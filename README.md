@@ -55,8 +55,8 @@ This codebase provides:
 ## 1. **Clone and Install**
 
 ```bash
-git clone https://github.com/hamedmp/nextjs-rag-postgres
-cd nextjs-rag-postgres
+git clone https://github.com/saneenpy/nextjs-rag-pgvector
+cd nextjs-rag-pgvector
 pnpm install
 ```
 
